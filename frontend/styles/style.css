@@ -147,6 +147,129 @@ body {
     color: #c6d0e0;
     font-size: 14px;
     line-height: 1.8;
+    overflow-x: auto;
+}
+
+/* Elementos compartilhados entre seções */
+
+.section-header {
+    margin-bottom: 45px;
+}
+
+.section-subtitle {
+    color: #4d9fff;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-header h2 {
+    font-size: 36px;
+    margin-top: 12px;
+}
+
+/* Sobre mim */
+
+.about {
+    padding: 100px 10%;
+    border-top: 1px solid #252832;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 60px;
+}
+
+.about-text h3 {
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    color: #aeb2bd;
+    line-height: 1.9;
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+.about-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.info-card {
+    background-color: #191d26;
+    border: 1px solid #303746;
+    border-radius: 8px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.info-label {
+    color: #4d9fff;
+    font-size: 13px;
+}
+
+.info-card strong {
+    font-size: 16px;
+}
+
+.info-card span:last-child {
+    color: #aeb2bd;
+    font-size: 14px;
+}
+
+/* Tecnologias */
+
+.skills {
+    padding: 100px 10%;
+    border-top: 1px solid #252832;
+}
+
+.skills-description {
+    color: #aeb2bd;
+    margin-top: -25px;
+    margin-bottom: 35px;
+    line-height: 1.7;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.skill-card {
+    background-color: #191d26;
+    border: 1px solid #303746;
+    border-radius: 8px;
+    padding: 25px 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    border-color: #4d9fff;
+    transform: translateY(-4px);
+}
+
+.skill-name {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.skill-category {
+    color: #9299a8;
+    font-size: 13px;
 }
 
 /* Responsividade */
@@ -176,6 +299,23 @@ body {
         width: 100%;
     }
 
+    .about {
+        padding: 70px 5%;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .skills {
+        padding: 70px 5%;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
 }
 
 @media (max-width: 450px) {
@@ -187,10 +327,20 @@ body {
 
     .nav-links {
         gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
     .hero-buttons {
         flex-wrap: wrap;
+    }
+
+    .section-header h2 {
+        font-size: 30px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
     }
 
 }
