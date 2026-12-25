@@ -331,14 +331,15 @@ section {
 /* PROJETOS */
 
 .projects {
-    max-width: 100%;
-    padding: 100px max(30px, calc((100% - 1400px) / 2));
+    max-width: 1200px;
+    margin: auto;
+    padding: 100px 30px;
     background: #111318;
     color: #f1f1f1;
 }
 
 .projects-header {
-    max-width: 1400px;
+    max-width: 100%;
     margin: 0 auto 45px;
 }
 
@@ -358,7 +359,7 @@ section {
 }
 
 .projects-grid {
-    max-width: 1400px;
+    max-width: 100%;
     margin: auto;
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -874,10 +875,6 @@ section {
 
     .section {
         padding: 75px 22px;
-    }
-
-    .section-header h2 {
-        font-size: 30px;
     }
 
     .skills-grid {
