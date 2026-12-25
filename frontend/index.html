@@ -5,6 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Gabriel Pawlowski, estudante de Sistemas de Informação e desenvolvedor de software.">
 
     <title>Gabriel | Desenvolvedor de Software</title>
 
@@ -13,573 +14,486 @@
 
 <body>
 
-    <!-- NAVEGAÇÃO -->
     <header class="navbar">
-        <nav class="nav-container">
+        <div class="container navbar-content">
             <a href="#inicio" class="logo">gabriel.dev</a>
 
-            <ul class="nav-links">
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#tecnologias">Tecnologias</a></li>
-                <li><a href="#projetos">Projetos</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
-        </nav>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#tecnologias">Tecnologias</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
 
-        <!-- INÍCIO -->
-        <section class="hero" id="inicio">
+        <section class="hero section" id="inicio">
+            <div class="container hero-content">
 
-            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="section-subtitle">
+                        OLÁ, SEJA BEM-VINDO AO MEU PORTFÓLIO!
+                    </span>
 
-                <span class="hero-welcome">
-                    Olá, seja bem-vindo ao meu portfólio!
-                </span>
+                    <h1>Gabriel Pawlowski</h1>
+                    <h2>Desenvolvedor de Software</h2>
 
-                <h1>Gabriel Pawlowski</h1>
+                    <p>
+                        Estudante de Sistemas de Informação na UFOP,
+                        interessado em desenvolvimento de software,
+                        construção de aplicações e resolução de problemas
+                        utilizando tecnologia.
+                    </p>
 
-                <h2>Desenvolvedor de Software</h2>
+                    <div class="hero-buttons">
+                        <a href="#projetos" class="btn btn-primary">
+                            Ver projetos
+                        </a>
 
-                <p>
-                    Estudante de Sistemas de Informação na UFOP,
-                    interessado em desenvolvimento de software,
-                    construção de aplicações e resolução de problemas
-                    utilizando tecnologia.
-                </p>
+                        <a href="https://github.com/gabrielpawlo"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-secondary">
+                            GitHub
+                        </a>
+                    </div>
+                </div>
 
-                <div class="hero-buttons">
+                <div class="hero-code">
+                    <div class="code-header">
+                        <span>developer.cs</span>
+                    </div>
 
-                    <a href="#projetos" class="btn btn-primary">
-                        Ver projetos
+                    <pre><code>public class Developer
+{
+    public string Name = "Gabriel";
+    public string Role = "Software Developer";
+    public string Language = "C#";
+}</code></pre>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="about section" id="sobre">
+            <div class="container">
+
+                <div class="section-header">
+                    <span class="section-subtitle">CONHEÇA UM POUCO MAIS</span>
+                    <h2>Sobre mim</h2>
+                </div>
+
+                <div class="about-content">
+
+                    <div class="about-text">
+                        <h3>Desenvolvimento, aprendizado e tecnologia.</h3>
+
+                        <p>
+                            Sou estudante de Sistemas de Informação na
+                            Universidade Federal de Ouro Preto (UFOP),
+                            interessado no desenvolvimento de software
+                            e na construção de soluções tecnológicas.
+                        </p>
+
+                        <p>
+                            Tenho me dedicado ao aprendizado de linguagens,
+                            ferramentas e conceitos da engenharia de software,
+                            buscando desenvolver projetos que contribuam
+                            para minha evolução como desenvolvedor.
+                        </p>
+
+                        <p>
+                            Atualmente, tenho maior contato com C# e .NET,
+                            além de explorar outras tecnologias e áreas
+                            do desenvolvimento...
+                        </p>
+                    </div>
+
+                    <div class="about-info">
+
+                        <div class="info-card">
+                            <h4>Formação</h4>
+                            <p>Sistemas de Informação</p>
+                            <span>UFOP</span>
+                        </div>
+
+                        <div class="info-card">
+                            <h4>Área de interesse</h4>
+                            <p>Desenvolvimento de Software</p>
+                            <span>Construção de aplicações</span>
+                        </div>
+
+                        <div class="info-card">
+                            <h4>Principal linguagem</h4>
+                            <p>C#</p>
+                            <span>.NET / ASP.NET Core</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills section" id="tecnologias">
+            <div class="container">
+
+                <div class="section-header">
+                    <span class="section-subtitle">FERRAMENTAS E CONHECIMENTOS</span>
+                    <h2>Tecnologias</h2>
+
+                    <p>
+                        Algumas das tecnologias e ferramentas com as quais
+                        tenho trabalhado e estudado.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <h3>C#</h3>
+                        <p>Linguagem de programação</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>.NET</h3>
+                        <p>Desenvolvimento de aplicações</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>ASP.NET Core</h3>
+                        <p>Desenvolvimento de APIs</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>SQL</h3>
+                        <p>Banco de dados</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Docker</h3>
+                        <p>Containers</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Git</h3>
+                        <p>Controle de versão</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>JavaScript</h3>
+                        <p>Desenvolvimento web</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>HTML / CSS</h3>
+                        <p>Estrutura e estilização web</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="projects section" id="projetos">
+            <div class="container">
+
+                <div class="section-header">
+                    <span class="section-subtitle">MEUS TRABALHOS</span>
+                    <h2>Projetos</h2>
+
+                    <p>
+                        Alguns projetos que desenvolvi durante meus estudos
+                        e minha trajetória na programação...
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+
+                        <div class="project-image chat-image">
+                            <div class="mock-browser">
+
+                                <div class="mock-browser-bar">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                                <div class="mock-chat">
+                                    <div class="mock-chat-sidebar">
+                                        <strong>Mensagens</strong>
+                                        <div></div>
+                                        <div></div>
+                                        <div></div>
+                                    </div>
+
+                                    <div class="mock-chat-content">
+                                        <strong>Chat em tempo real</strong>
+
+                                        <div class="mock-bubble received">
+                                            Olá! Tudo bem?
+                                        </div>
+
+                                        <div class="mock-bubble sent">
+                                            Tudo sim!
+                                        </div>
+
+                                        <div class="mock-bubble received">
+                                            Vamos conversar?
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+                            <h3>Chat em tempo real</h3>
+
+                            <p>
+                                Aplicação de mensagens em tempo real
+                                desenvolvida com C# e ASP.NET Core.
+                                Utiliza SignalR para comunicação entre
+                                usuários e armazenamento de mensagens...
+                            </p>
+
+                            <div class="project-tags">
+                                <span>C#</span>
+                                <span>.NET</span>
+                                <span>SignalR</span>
+                                <span>Docker</span>
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/gabrielpawlo/chat-realtime-backend"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   title="Repositório no GitHub">
+
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.4-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.54.23 2.68.12 2.96.72.78 1.15 1.78 1.15 3.01 0 4.3-2.61 5.24-5.1 5.52.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8z"/>
+                                    </svg>
+                                </a>
+
+                                <a href="https://gabrielpawlo.github.io/chat-realtime-frontend/"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   title="Ver demonstração">
+
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M14 3h7v7h-2V6.41l-9.3 9.3-1.4-1.42 9.29-9.29H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/>
+                                    </svg>
+                                </a>
+
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+
+                        <div class="project-image cafezes-image">
+                            <div class="mock-dashboard">
+
+                                <div class="mock-dashboard-header">
+                                    <strong>Cafezes</strong>
+                                    <span>System Control</span>
+                                </div>
+
+                                <div class="mock-dashboard-body">
+
+                                    <div class="mock-dashboard-menu">
+                                        <span>Dashboard</span>
+                                        <span>Produtos</span>
+                                        <span>Estoque</span>
+                                        <span>Vendas</span>
+                                    </div>
+
+                                    <div class="mock-dashboard-main">
+                                        <strong>Visão geral</strong>
+
+                                        <div class="mock-dashboard-cards">
+                                            <div>Produtos</div>
+                                            <div>Estoque</div>
+                                            <div>Vendas</div>
+                                        </div>
+
+                                        <div class="mock-dashboard-chart">
+                                            <i></i>
+                                            <i></i>
+                                            <i></i>
+                                            <i></i>
+                                            <i></i>
+                                            <i></i>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+                            <h3>CafezesBI</h3>
+
+                            <p>
+                                Projeto desenvolvido durante minha
+                                trajetória acadêmica, com o objetivo de ...
+                                Mais detalhes sobre suas funcionalidades
+                                e desenvolvimento serão adicionados aqui.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>...</span>
+                                <span>...</span>
+                                <span>...</span>
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/gabrielpawlo/CafezesBI"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   title="Repositório no GitHub">
+
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.4-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.54.23 2.68.12 2.96.72.78 1.15 1.78 1.15 3.01 0 4.3-2.61 5.24-5.1 5.52.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8z"/>
+                                    </svg>
+                                </a>
+
+                                <a href="https://cafezesbi.onrender.com/"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   title="Acessar o Cafezes online">
+
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M14 3h7v7h-2V6.41l-9.3 9.3-1.4-1.42 9.29-9.29H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/>
+                                    </svg>
+                                </a>
+
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+
+                        <div class="project-image helpanki-image">
+                            <div class="mock-document">
+
+                                <div class="mock-document-header">
+                                    <strong>HelpAnki</strong>
+                                    <span>Documentação do projeto</span>
+                                </div>
+
+                                <div class="mock-document-content">
+                                    <div class="mock-document-title"></div>
+                                    <div class="mock-document-line"></div>
+                                    <div class="mock-document-line"></div>
+                                    <div class="mock-document-line short"></div>
+
+                                    <div class="mock-uml">
+                                        <div>
+                                            <strong>Card</strong>
+                                            <span>id</span>
+                                            <span>question</span>
+                                            <span>answer</span>
+                                        </div>
+
+                                        <div>
+                                            <strong>Note</strong>
+                                            <span>fields</span>
+                                            <span>cards</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-info">
+                            <h3>HelpAnki</h3>
+
+                            <p>
+                                Projeto acadêmico de Engenharia de Software
+                                voltado à análise e documentação do Anki,
+                                envolvendo requisitos, diagramas UML e
+                                propostas de melhoria...
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Engenharia de Software</span>
+                                <span>UML</span>
+                                <span>Mermaid</span>
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/gabrielpawlo/help_docAnki"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   title="Repositório no GitHub">
+
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.4-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.54.23 2.68.12 2.96.72.78 1.15 1.78 1.15 3.01 0 4.3-2.61 5.24-5.1 5.52.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8z"/>
+                                    </svg>
+                                </a>
+
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section" id="contato">
+            <div class="container">
+
+                <div class="section-header">
+                    <span class="section-subtitle">VAMOS CONVERSAR?</span>
+                    <h2>Contato</h2>
+
+                    <p>
+                        Entre em contato comigo para conversar sobre
+                        tecnologia, projetos e oportunidades...
+                    </p>
+                </div>
+
+                <div class="contact-content">
+
+                    <a href="mailto:gabrielgpawlowski@gmail.com"
+                       class="contact-link">
+                        <span>Email</span>
+                        <strong>gabrielgpawlowski@gmail.com</strong>
                     </a>
 
                     <a href="https://github.com/gabrielpawlo"
                        target="_blank"
                        rel="noopener noreferrer"
-                       class="btn btn-secondary">
-                        GitHub ↗
+                       class="contact-link">
+                        <span>GitHub</span>
+                        <strong>github.com/gabrielpawlo</strong>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/ggpawlowski/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="contact-link">
+                        <span>LinkedIn</span>
+                        <strong>linkedin.com/in/ggpawlowski</strong>
                     </a>
 
                 </div>
-
             </div>
-
-            <div class="hero-code">
-
-                <div class="code-header">
-
-                    <div class="code-dots">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
-
-                    <span>developer.cs</span>
-
-                </div>
-
-                <pre><code>
-public class Developer
-{
-    public string Name = "Gabriel";
-    public string Role = "Software Developer";
-    public string Language = "C#";
-}
-                </code></pre>
-
-            </div>
-
-        </section>
-
-
-        <!-- SOBRE MIM -->
-        <section class="about section" id="sobre">
-
-            <div class="section-header">
-
-                <span class="section-subtitle">
-                    CONHEÇA UM POUCO MAIS
-                </span>
-
-                <h2>Sobre mim</h2>
-
-            </div>
-
-            <div class="about-content">
-
-                <div class="about-text">
-
-                    <h3>
-                        Desenvolvimento, aprendizado e tecnologia.
-                    </h3>
-
-                    <p>
-                        Sou estudante de Sistemas de Informação na
-                        Universidade Federal de Ouro Preto (UFOP),
-                        interessado no desenvolvimento de software
-                        e na construção de soluções tecnológicas.
-                    </p>
-
-                    <p>
-                        Tenho me dedicado ao aprendizado de linguagens,
-                        ferramentas e conceitos da engenharia de software,
-                        buscando desenvolver projetos que contribuam
-                        para minha evolução como desenvolvedor.
-                    </p>
-
-                    <p>
-                        Atualmente, tenho maior contato com C# e .NET,
-                        além de explorar outras tecnologias e áreas
-                        do desenvolvimento...
-                    </p>
-
-                </div>
-
-                <div class="about-info">
-
-                    <div class="info-card">
-                        <span>Formação</span>
-                        <h4>Sistemas de Informação</h4>
-                        <p>Universidade Federal de Ouro Preto</p>
-                    </div>
-
-                    <div class="info-card">
-                        <span>Área de interesse</span>
-                        <h4>Desenvolvimento de Software</h4>
-                        <p>Construção de aplicações</p>
-                    </div>
-
-                    <div class="info-card">
-                        <span>Principal linguagem</span>
-                        <h4>C# / .NET</h4>
-                        <p>ASP.NET Core</p>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- TECNOLOGIAS -->
-        <section class="skills section" id="tecnologias">
-
-            <div class="section-header">
-
-                <span class="section-subtitle">
-                    FERRAMENTAS E CONHECIMENTOS
-                </span>
-
-                <h2>Tecnologias</h2>
-
-                <p>
-                    Algumas das tecnologias e ferramentas com as quais
-                    tenho trabalhado e estudado.
-                </p>
-
-            </div>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <span class="skill-symbol">C#</span>
-                    <h3>C#</h3>
-                    <p>Linguagem de programação</p>
-                </div>
-
-                <div class="skill-card">
-                    <span class="skill-symbol">.NET</span>
-                    <h3>.NET</h3>
-                    <p>Plataforma de desenvolvimento</p>
-                </div>
-
-                <div class="skill-card">
-                    <span class="skill-symbol">API</span>
-                    <h3>ASP.NET Core</h3>
-                    <p>Desenvolvimento de APIs</p>
-                </div>
-
-                <div class="skill-card">
-                    <span class="skill-symbol">SQL</span>
-                    <h3>SQL</h3>
-                    <p>Bancos de dados</p>
-                </div>
-
-                <div class="skill-card">
-                    <span class="skill-symbol">DO</span>
-                    <h3>Docker</h3>
-                    <p>Containers</p>
-                </div>
-
-                <div class="skill-card">
-                    <span class="skill-symbol">GIT</span>
-                    <h3>Git</h3>
-                    <p>Controle de versão</p>
-                </div>
-
-                <div class="skill-card">
-                    <span class="skill-symbol">JS</span>
-                    <h3>JavaScript</h3>
-                    <p>Desenvolvimento web</p>
-                </div>
-
-                <div class="skill-card">
-                    <span class="skill-symbol">HTML</span>
-                    <h3>HTML / CSS</h3>
-                    <p>Estrutura e estilização web</p>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- PROJETOS -->
-        <section class="projects section" id="projetos">
-
-            <div class="section-header">
-
-                <span class="section-subtitle">
-                    MEUS TRABALHOS
-                </span>
-
-                <h2>Projetos</h2>
-
-                <p>
-                    Alguns projetos que desenvolvi durante meus estudos
-                    e minha trajetória na programação...
-                </p>
-
-            </div>
-
-            <div class="projects-grid">
-
-                <!-- PROJETO 1: CHAT EM TEMPO REAL -->
-                <article class="project-card">
-
-                    <span class="project-number">01</span>
-
-                    <!-- PRÉVIA DO CHAT -->
-                    <div class="project-preview chat-preview">
-
-                        <div class="preview-topbar">
-                            <span class="preview-dot"></span>
-                            <span>Chat em tempo real</span>
-                            <span class="preview-status">● Online</span>
-                        </div>
-
-                        <div class="chat-window">
-
-                            <div class="chat-message received">
-                                Olá! Tudo bem?
-                            </div>
-
-                            <div class="chat-message sent">
-                                Tudo sim! E você?
-                            </div>
-
-                            <div class="chat-message received">
-                                Tudo certo!
-                            </div>
-
-                        </div>
-
-                        <div class="chat-input">
-                            <span>Digite sua mensagem...</span>
-                            <span>➤</span>
-                        </div>
-
-                    </div>
-
-                    <h3>Chat em tempo real</h3>
-
-                    <p>
-                        Aplicação de mensagens em tempo real desenvolvida
-                        utilizando C# e ASP.NET Core. O projeto utiliza
-                        SignalR para comunicação entre usuários e banco
-                        de dados para armazenar as mensagens.
-                    </p>
-
-                    <div class="project-tags">
-                        <span>C#</span>
-                        <span>ASP.NET Core</span>
-                        <span>SignalR</span>
-                        <span>Docker</span>
-                    </div>
-
-                    <div class="project-links">
-
-                        <a href="https://github.com/gabrielpawlo/chat-realtime-backend"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Backend ↗
-                        </a>
-
-                        <a href="https://github.com/gabrielpawlo/chat-realtime-frontend"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Frontend ↗
-                        </a>
-
-                        <a href="https://gabrielpawlo.github.io/chat-realtime-frontend/"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Demonstração ↗
-                        </a>
-
-                    </div>
-
-                </article>
-
-
-                <!-- PROJETO 2: CAFEZES -->
-                <article class="project-card">
-
-                    <span class="project-number">02</span>
-
-                    <!-- PRÉVIA DO CAFEZES -->
-                    <div class="project-preview cafezes-preview">
-
-                        <div class="preview-topbar">
-                            <span class="preview-dot"></span>
-                            <span>Cafezes System Control</span>
-                        </div>
-
-                        <div class="dashboard-preview">
-
-                            <div class="dashboard-sidebar">
-                                <span>MENU</span>
-                                <span>Visão geral</span>
-                                <span>Produtos</span>
-                                <span>Estoque</span>
-                            </div>
-
-                            <div class="dashboard-content">
-
-                                <span class="dashboard-label">
-                                    PAINEL DE CONTROLE
-                                </span>
-
-                                <strong>Visão geral</strong>
-
-                                <div class="dashboard-stats">
-
-                                    <div>
-                                        <small>Produtos</small>
-                                        <b>---</b>
-                                    </div>
-
-                                    <div>
-                                        <small>Estoque</small>
-                                        <b>---</b>
-                                    </div>
-
-                                </div>
-
-                                <div class="dashboard-chart">
-                                    <span></span>
-                                    <span></span>
-                                    <span></span>
-                                    <span></span>
-                                    <span></span>
-                                    <span></span>
-                                    <span></span>
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <h3>Cafezes System Control</h3>
-
-                    <p>
-                        Sistema desenvolvido para auxiliar no gerenciamento
-                        de uma cafeteria, com funcionalidades de controle
-                        de produtos, estoque, vendas e fornecedores...
-                    </p>
-
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>Flask</span>
-                        <span>PostgreSQL</span>
-                        <span>HTML</span>
-                        <span>CSS</span>
-                    </div>
-
-                    <div class="project-links">
-
-                        <a href="#"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Repositório ↗
-                        </a>
-
-                    </div>
-
-                </article>
-
-
-                <!-- PROJETO 3: HELPANKI -->
-                <article class="project-card">
-
-                    <span class="project-number">03</span>
-
-                    <!-- PRÉVIA DO HELPANKI -->
-                    <div class="project-preview helpanki-preview">
-
-                        <div class="preview-topbar">
-                            <span class="preview-dot"></span>
-                            <span>HelpAnki — Documentação</span>
-                        </div>
-
-                        <div class="uml-preview">
-
-                            <div class="uml-box">
-                                <strong>Card</strong>
-                                <span>----------------</span>
-                                <small>id</small>
-                                <small>question</small>
-                                <small>answer</small>
-                            </div>
-
-                            <div class="uml-connector">↓</div>
-
-                            <div class="uml-box uml-secondary">
-                                <strong>Note</strong>
-                                <span>----------------</span>
-                                <small>fields</small>
-                                <small>cards</small>
-                            </div>
-
-                        </div>
-
-                        <span class="uml-caption">
-                            DOCUMENTAÇÃO • UML
-                        </span>
-
-                    </div>
-
-                    <h3>HelpAnki</h3>
-
-                    <p>
-                        Projeto acadêmico de Engenharia de Software
-                        com foco na análise e documentação do Anki.
-                        Envolve levantamento de requisitos, diagramas
-                        UML e uma proposta de evolução para a
-                        documentação do software...
-                    </p>
-
-                    <div class="project-tags">
-                        <span>Engenharia de Software</span>
-                        <span>UML</span>
-                        <span>Mermaid</span>
-                        <span>GitHub</span>
-                    </div>
-
-                    <div class="project-links">
-
-                        <a href="https://github.com/gabrielpawlo/help_docAnki"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Repositório ↗
-                        </a>
-
-                    </div>
-
-                </article>
-
-
-                <!-- ESPAÇO PARA FUTUROS PROJETOS -->
-                <article class="project-card project-placeholder">
-
-                    <span class="project-number">04</span>
-
-                    <div class="future-preview">
-                        <span>+</span>
-                    </div>
-
-                    <h3>Outro projeto...</h3>
-
-                    <p>
-                        Espaço reservado para apresentar um novo projeto
-                        desenvolvido durante minha trajetória...
-                    </p>
-
-                    <div class="project-tags">
-                        <span>...</span>
-                        <span>...</span>
-                    </div>
-
-                    <div class="project-links">
-                        <a href="#projetos">
-                            Em desenvolvimento
-                        </a>
-                    </div>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- CONTATO -->
-        <section class="contact section" id="contato">
-
-            <div class="section-header">
-
-                <span class="section-subtitle">
-                    VAMOS CONVERSAR?
-                </span>
-
-                <h2>Contato</h2>
-
-                <p>
-                    Estou aberto a conhecer novas oportunidades,
-                    compartilhar conhecimentos e trocar experiências...
-                </p>
-
-            </div>
-
-            <div class="contact-links">
-
-                <a href="https://github.com/gabrielpawlo"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    GitHub ↗
-                </a>
-
-                <a href="https://www.linkedin.com/in/ggpawlowski/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    LinkedIn ↗
-                </a>
-
-                <a href="mailto:seuemail@exemplo.com">
-                    E-mail ↗
-                </a>
-
-            </div>
-
         </section>
 
     </main>
 
-
-    <!-- RODAPÉ -->
     <footer class="footer">
-
-        <p>
-            Desenvolvido por Gabriel Pawlowski
-        </p>
-
-        <span>© 2026 - Todos os direitos reservados.</span>
-
+        <div class="container">
+            <p>© 2026 Gabriel Pawlowski. Todos os direitos reservados.</p>
+        </div>
     </footer>
 
     <script src="scripts/script.js"></script>
