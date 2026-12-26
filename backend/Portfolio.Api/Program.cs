@@ -80,10 +80,10 @@ app.MapPost("/api/contact", async (
 {
     var message = new ContactMessage
     {
-        Name = request.Name.Trim(),
-        Email = request.Email.Trim(),
-        Subject = request.Subject.Trim(),
-        Message = request.Message.Trim(),
+        Name = request.Name?.Trim() ?? string.Empty,
+        Email = request.Email?.Trim() ?? string.Empty,
+        Subject = request.Subject?.Trim() ?? string.Empty,
+        Message = request.Message?.Trim() ?? string.Empty,
         CreatedAtUtc = DateTime.UtcNow
     };
 
