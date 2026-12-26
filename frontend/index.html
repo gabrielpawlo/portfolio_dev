@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -303,6 +302,12 @@ public class Developer
                                     <path d="M14 3h7v7h-2V6.41l-9.3 9.3-1.4-1.42 9.29-9.29H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/>
                                 </svg>
                             </a>
+
+                            <button type="button"
+                                    class="project-details-button"
+                                    data-modal-open="chat-details">
+                                Ver detalhes <span>↗</span>
+                            </button>
                         </div>
                     </div>
 
@@ -361,9 +366,10 @@ public class Developer
                         </p>
 
                         <div class="project-tags">
-                            <span>...</span>
-                            <span>...</span>
-                            <span>...</span>
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>PostgreSQL</span>
+                            <span>JavaScript</span>
                         </div>
 
                         <div class="project-links">
@@ -372,18 +378,24 @@ public class Developer
                                rel="noopener noreferrer"
                                title="Repositório no GitHub">
                                 <svg viewBox="0 0 24 24" aria-hidden="true">
-                                    <path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.4-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.54.23 2.68.12 2.96.72.78 1.15 1.78 1.15 3.01 0 4.3-2.61 5.24-5.1 5.52.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8z"/>
+                                    <path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.4-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.54.23 2.68.12 2.96.72.78 1.15 1.78 1.15 3.01c0 4.3-2.61 5.24-5.1 5.52.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8z"/>
                                 </svg>
                             </a>
 
                             <a href="https://cafezesbi.onrender.com/"
                                target="_blank"
                                rel="noopener noreferrer"
-                               title="Acessar o Cafezes">
+                               title="Acessar aplicação">
                                 <svg viewBox="0 0 24 24" aria-hidden="true">
                                     <path d="M14 3h7v7h-2V6.41l-9.3 9.3-1.4-1.42 9.29-9.29H14V3zM5 5h6v2H7v10h10v-4h2v6H5V5z"/>
                                 </svg>
                             </a>
+
+                            <button type="button"
+                                    class="project-details-button"
+                                    data-modal-open="cafezes-details">
+                                Ver detalhes <span>↗</span>
+                            </button>
                         </div>
                     </div>
 
@@ -445,9 +457,15 @@ public class Developer
                                rel="noopener noreferrer"
                                title="Repositório no GitHub">
                                 <svg viewBox="0 0 24 24" aria-hidden="true">
-                                    <path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.4-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.54.23 2.68.12 2.96.72.78 1.15 1.78 1.15 3.01 0 4.3-2.61 5.24-5.1 5.52.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8z"/>
+                                    <path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.4-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.54.23 2.68.12 2.96.72.78 1.15 1.78 1.15 3.01c0 4.3-2.61 5.24-5.1 5.52.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8z"/>
                                 </svg>
                             </a>
+
+                            <button type="button"
+                                    class="project-details-button"
+                                    data-modal-open="helpanki-details">
+                                Ver detalhes <span>↗</span>
+                            </button>
                         </div>
                     </div>
 
@@ -517,6 +535,182 @@ public class Developer
                 </a>
 
             </div>
+
+        </section>
+
+        <section class="project-details" aria-label="Detalhes dos projetos">
+
+            <dialog class="project-dialog" id="chat-details">
+                <div class="project-dialog-content">
+                    <button type="button" class="project-dialog-close" data-modal-close aria-label="Fechar">&times;</button>
+
+                    <div class="project-detail-visual chat-detail-visual">
+                        CHAT EM TEMPO REAL
+                    </div>
+
+                    <span class="section-subtitle">PROJETO</span>
+                    <h2>Chat em tempo real</h2>
+
+                    <p class="project-detail-description">
+                        Aplicação web de mensagens em tempo real desenvolvida
+                        com C# e ASP.NET Core. O SignalR realiza a comunicação
+                        entre os usuários, enquanto as mensagens são armazenadas
+                        para consulta do histórico.
+                    </p>
+
+                    <div class="project-detail-columns">
+                        <div>
+                            <h3>Funcionalidades</h3>
+                            <ul>
+                                <li>Comunicação entre usuários em tempo real.</li>
+                                <li>Armazenamento das mensagens.</li>
+                                <li>Carregamento do histórico de conversas.</li>
+                                <li>Frontend e backend organizados em projetos separados.</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3>Tecnologias</h3>
+                            <div class="project-tags">
+                                <span>C#</span>
+                                <span>.NET</span>
+                                <span>ASP.NET Core</span>
+                                <span>SignalR</span>
+                                <span>Docker</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-detail-actions">
+                        <a href="https://gabrielpawlo.github.io/chat-realtime-frontend/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-primary">
+                            Ver aplicação ↗
+                        </a>
+
+                        <a href="https://github.com/gabrielpawlo/chat-realtime-backend"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-secondary">
+                            Backend no GitHub ↗
+                        </a>
+                    </div>
+                </div>
+            </dialog>
+
+            <dialog class="project-dialog" id="cafezes-details">
+                <div class="project-dialog-content">
+                    <button type="button" class="project-dialog-close" data-modal-close aria-label="Fechar">&times;</button>
+
+                    <div class="project-detail-visual cafezes-detail-visual">
+                        CAFEZES · SYSTEM CONTROL
+                    </div>
+
+                    <span class="section-subtitle">PROJETO ACADÊMICO</span>
+                    <h2>Cafezes System Control</h2>
+
+                    <p class="project-detail-description">
+                        Aplicação web de controle de estoque desenvolvida
+                        como projeto acadêmico. O sistema utiliza Python
+                        com Flask no backend, interface em HTML, CSS e
+                        JavaScript e banco de dados PostgreSQL.
+                    </p>
+
+                    <div class="project-detail-columns">
+                        <div>
+                            <h3>Funcionalidades</h3>
+                            <ul>
+                                <li>Gerenciamento de produtos e fornecedores.</li>
+                                <li>Controle de estoque e alertas de estoque mínimo.</li>
+                                <li>Registro de vendas com atualização do estoque.</li>
+                                <li>Gerenciamento de pedidos e painel de informações.</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3>Tecnologias</h3>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Flask</span>
+                                <span>PostgreSQL</span>
+                                <span>SQL</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-detail-actions">
+                        <a href="https://cafezesbi.onrender.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-primary">
+                            Acessar aplicação ↗
+                        </a>
+
+                        <a href="https://github.com/gabrielpawlo/CafezesBI"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-secondary">
+                            GitHub ↗
+                        </a>
+                    </div>
+                </div>
+            </dialog>
+
+            <dialog class="project-dialog" id="helpanki-details">
+                <div class="project-dialog-content">
+                    <button type="button" class="project-dialog-close" data-modal-close aria-label="Fechar">&times;</button>
+
+                    <div class="project-detail-visual helpanki-detail-visual">
+                        HELPANKI · DOCUMENTAÇÃO
+                    </div>
+
+                    <span class="section-subtitle">PROJETO ACADÊMICO</span>
+                    <h2>HelpAnki</h2>
+
+                    <p class="project-detail-description">
+                        Projeto acadêmico de Engenharia de Software
+                        voltado à análise e documentação do Anki,
+                        explorando sua estrutura e registrando propostas
+                        de melhoria.
+                    </p>
+
+                    <div class="project-detail-columns">
+                        <div>
+                            <h3>Atividades desenvolvidas</h3>
+                            <ul>
+                                <li>Análise de requisitos e funcionalidades.</li>
+                                <li>Elaboração de diagramas UML.</li>
+                                <li>Documentação da arquitetura e de partes do sistema.</li>
+                                <li>Propostas de melhoria para o projeto.</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3>Ferramentas e conceitos</h3>
+                            <div class="project-tags">
+                                <span>Engenharia de Software</span>
+                                <span>UML</span>
+                                <span>Mermaid</span>
+                                <span>Documentação</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-detail-actions">
+                        <a href="https://github.com/gabrielpawlo/help_docAnki"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-primary">
+                            Repositório no GitHub ↗
+                        </a>
+                    </div>
+                </div>
+            </dialog>
 
         </section>
 
