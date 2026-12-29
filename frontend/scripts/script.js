@@ -20,6 +20,22 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
+    // Brilho azul sutil que acompanha o cursor no fundo
+    const cursorGlow = document.querySelector(".cursor-glow");
+
+    if (cursorGlow && window.matchMedia("(pointer: fine)").matches
+        && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.addEventListener("pointermove", (event) => {
+            cursorGlow.style.setProperty("--glow-x", event.clientX + "px");
+            cursorGlow.style.setProperty("--glow-y", event.clientY + "px");
+            cursorGlow.classList.add("is-visible");
+        }, { passive: true });
+
+        document.addEventListener("pointerleave", () => {
+            cursorGlow.classList.remove("is-visible");
+        });
+    }
+
     // Formulário de contato: API quando configurada; e-mail como alternativa.
     const form = document.getElementById("contact-form");
     if (!form) return;
