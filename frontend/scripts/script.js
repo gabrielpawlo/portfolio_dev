@@ -20,18 +20,21 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-    // Brilho azul sutil que acompanha o cursor no fundo
+    // Brilho azul que acompanha o mouse.
     const cursorGlow = document.querySelector(".cursor-glow");
 
-    if (cursorGlow && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-        document.addEventListener("pointermove", (event) => {
-            if (event.pointerType !== "mouse" && event.pointerType !== "pen") return;
-            cursorGlow.style.setProperty("--glow-x", event.clientX + "px");
-            cursorGlow.style.setProperty("--glow-y", event.clientY + "px");
-            cursorGlow.classList.add("is-visible");
-        }, { passive: true });
+    if (cursorGlow) {
+        const moveGlow = (event) => {
+            // Não exibe o efeito para toques; mouse e caneta são aceitos.
+            if (event.pointerType === "touch") return;
 
-        document.addEventListener("pointerleave", () => {
+            cursorGlow.style.left = event.clientX + "px";
+            cursorGlow.style.top = event.clientY + "px";
+            cursorGlow.classList.add("is-visible");
+        };
+
+        window.addEventListener("pointermove", moveGlow, { passive: true });
+        window.addEventListener("pointerleave", () => {
             cursorGlow.classList.remove("is-visible");
         });
     }
