@@ -23,9 +23,9 @@ document.addEventListener("DOMContentLoaded", () => {
     // Brilho azul sutil que acompanha o cursor no fundo
     const cursorGlow = document.querySelector(".cursor-glow");
 
-    if (cursorGlow && window.matchMedia("(pointer: fine)").matches
-        && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (cursorGlow && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
         document.addEventListener("pointermove", (event) => {
+            if (event.pointerType !== "mouse" && event.pointerType !== "pen") return;
             cursorGlow.style.setProperty("--glow-x", event.clientX + "px");
             cursorGlow.style.setProperty("--glow-y", event.clientY + "px");
             cursorGlow.classList.add("is-visible");
