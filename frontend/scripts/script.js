@@ -20,87 +20,28 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-    // Terminal interativo do portfólio
-    const terminalForm = document.getElementById("terminal-form");
-    const terminalInput = document.getElementById("terminal-input");
-    const terminalOutput = document.getElementById("terminal-output");
+    // Filtros interativos da seção de projetos
+    const projectFilters = document.querySelectorAll("[data-project-filter]");
+    const projectCards = document.querySelectorAll("[data-project-category]");
 
-    if (terminalForm && terminalInput && terminalOutput) {
-        const commands = {
-            help: [
-                "Comandos disponíveis:",
-                "  about     — um resumo sobre mim",
-                "  projects  — meus projetos",
-                "  skills    — tecnologias que estudo",
-                "  contact   — formas de contato",
-                "  clear     — limpar o terminal"
-            ],
-            about: [
-                "Gabriel Pawlowski",
-                "Estudante de Sistemas de Informação na UFOP.",
-                "Interessado em desenvolvimento de software, principalmente C# e .NET.",
-                "Sempre aprendendo e construindo projetos..."
-            ],
-            projects: [
-                "Projetos em destaque:",
-                "  chat-realtime  — C#, ASP.NET Core, SignalR e Docker",
-                "  Cafezes        — sistema de controle e gerenciamento",
-                "  HelpAnki       — análise e documentação com UML",
-                "Use a seção Projetos para acessar os repositórios e demonstrações."
-            ],
-            skills: [
-                "Tecnologias e ferramentas que venho estudando:",
-                "  C# · .NET · ASP.NET Core · SQL",
-                "  Docker · Git · JavaScript · HTML · CSS"
-            ],
-            contact: [
-                "Vamos conversar?",
-                "E-mail: gabrielgpawlowski@gmail.com",
-                "GitHub: github.com/gabrielpawlo",
-                "LinkedIn: linkedin.com/in/ggpawlowski"
-            ]
-        };
+    projectFilters.forEach((filter) => {
+        filter.addEventListener("click", () => {
+            const selectedCategory = filter.dataset.projectFilter;
 
-        const appendLine = (text, className = "") => {
-            const line = document.createElement("p");
-            if (className) line.className = className;
-            line.textContent = text;
-            terminalOutput.appendChild(line);
-        };
+            projectFilters.forEach((button) => {
+                const isActive = button === filter;
+                button.classList.toggle("is-active", isActive);
+                button.setAttribute("aria-pressed", String(isActive));
+            });
 
-        const runCommand = (rawCommand) => {
-            const command = rawCommand.trim().toLowerCase();
-            if (!command) return;
-            appendLine("gabriel@portfolio:~$ " + command, "terminal-command-line");
+            projectCards.forEach((card) => {
+                const shouldShow = selectedCategory === "all"
+                    || card.dataset.projectCategory === selectedCategory;
 
-            if (command === "clear") {
-                terminalOutput.replaceChildren();
-                return;
-            }
-
-            const result = commands[command];
-            if (!result) {
-                appendLine("Comando não encontrado: " + command + ". Digite help para ver as opções.", "terminal-error");
-            } else {
-                result.forEach((line) => appendLine(line, "terminal-result-line"));
-            }
-            terminalOutput.scrollTop = terminalOutput.scrollHeight;
-        };
-
-        terminalForm.addEventListener("submit", (event) => {
-            event.preventDefault();
-            runCommand(terminalInput.value);
-            terminalInput.value = "";
-            terminalInput.focus();
-        });
-
-        document.querySelectorAll("[data-terminal-command]").forEach((button) => {
-            button.addEventListener("click", () => {
-                runCommand(button.dataset.terminalCommand);
-                terminalInput.focus();
+                card.hidden = !shouldShow;
             });
         });
-    }
+    });
 
     // Formulário de contato: API quando configurada; e-mail como alternativa.
     const form = document.getElementById("contact-form");
