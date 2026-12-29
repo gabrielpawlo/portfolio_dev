@@ -20,29 +20,6 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
-    // Filtros interativos da seção de projetos
-    const projectFilters = document.querySelectorAll("[data-project-filter]");
-    const projectCards = document.querySelectorAll("[data-project-category]");
-
-    projectFilters.forEach((filter) => {
-        filter.addEventListener("click", () => {
-            const selectedCategory = filter.dataset.projectFilter;
-
-            projectFilters.forEach((button) => {
-                const isActive = button === filter;
-                button.classList.toggle("is-active", isActive);
-                button.setAttribute("aria-pressed", String(isActive));
-            });
-
-            projectCards.forEach((card) => {
-                const shouldShow = selectedCategory === "all"
-                    || card.dataset.projectCategory === selectedCategory;
-
-                card.hidden = !shouldShow;
-            });
-        });
-    });
-
     // Formulário de contato: API quando configurada; e-mail como alternativa.
     const form = document.getElementById("contact-form");
     if (!form) return;
