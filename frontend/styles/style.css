@@ -1349,3 +1349,81 @@ body {
     .hero-kicker { font-size: 10px; letter-spacing: 1.8px; }
     .code-footer { font-size: 10px; }
 }
+
+
+/* TEMA PRETO + BRILHO SUAVE ACOMPANHANDO O CURSOR */
+:root {
+    --background: #08090c;
+    --surface: #101115;
+    --surface-light: #17191f;
+    --border: #24262e;
+    --text: #f4f4f5;
+    --text-secondary: #a1a1aa;
+    --blue: #3978d6;
+    --blue-light: #78aaff;
+}
+html { background: #08090c; }
+body {
+    position: relative;
+    isolation: isolate;
+    background: #08090c;
+    color: #f4f4f5;
+}
+.navbar {
+    background: rgba(8, 9, 12, .88);
+    border-bottom-color: #202127;
+}
+.hero-code {
+    background: linear-gradient(145deg, #14161c, #0d0e12);
+    border-color: #292c35;
+    box-shadow: 0 24px 75px rgba(0, 0, 0, .48);
+}
+.code-header { background: #191b22; border-bottom-color: #292c35; }
+.hero-highlights { color: #f4f4f5; }
+.highlight-item { border-color: #282a31; }
+.info-card, .skill-card {
+    background: linear-gradient(145deg, #14161b, #0e0f13);
+    border-color: #292b33;
+}
+.skill-symbol { background: #1a1d25; }
+.projects {
+    background: #08090c;
+    color: #f4f4f5;
+}
+.project-card {
+    background: linear-gradient(155deg, #15171d, #0e0f13);
+    border-color: #292c35;
+}
+.project-image { background: #171a22; }
+.contact-form {
+    background: linear-gradient(145deg, #14161b, #0e0f13);
+    border-color: #292c35;
+}
+.footer { border-top-color: #24262e; }
+.cursor-glow {
+    --glow-x: 50vw;
+    --glow-y: 50vh;
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0;
+    background: radial-gradient(
+        380px circle at var(--glow-x) var(--glow-y),
+        rgba(48, 105, 190, .12),
+        rgba(35, 76, 137, .055) 35%,
+        transparent 72%
+    );
+    transition: opacity .35s ease;
+}
+.cursor-glow.is-visible { opacity: 1; }
+body > *:not(.cursor-glow) {
+    position: relative;
+    z-index: 1;
+}
+@media (hover: none), (pointer: coarse) {
+    .cursor-glow { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .cursor-glow { display: none; }
+}
