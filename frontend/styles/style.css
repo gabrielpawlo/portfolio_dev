@@ -1110,11 +1110,23 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     outline: 2px solid #82b4ff; outline-offset: 4px;
 }
 .skip-link {
-    position: fixed; top: 12px; left: 12px; z-index: 1000;
-    padding: 10px 14px; border-radius: 7px; background: #3978d6;
-    color: #fff; transform: translateY(-150%); transition: transform .2s;
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    z-index: 1000;
+    padding: 10px 14px;
+    border-radius: 7px;
+    background: #3978d6;
+    color: #fff;
+    visibility: hidden;
+    transform: translateY(-180%);
+    transition: transform .2s, visibility .2s;
 }
-.skip-link:focus { transform: translateY(0); }
+.skip-link:focus,
+.skip-link:focus-visible {
+    visibility: visible;
+    transform: translateY(0);
+}
 .navbar { backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
 .hero-content, .hero-code, .section-header, .about-text, .about-info, .skill-card, .project-card {
     animation: rise-in .65s both;
@@ -1405,9 +1417,10 @@ body {
     --glow-y: 50vh;
     position: fixed;
     inset: 0;
-    z-index: 0;
+    z-index: 2;
     pointer-events: none;
     opacity: 0;
+    mix-blend-mode: screen;
     background: radial-gradient(
         380px circle at var(--glow-x) var(--glow-y),
         rgba(48, 105, 190, .12),
