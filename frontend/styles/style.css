@@ -1363,7 +1363,7 @@ body {
 }
 
 
-/* TEMA PRETO + BRILHO SUAVE ACOMPANHANDO O CURSOR */
+/* TEMA PRETO + BRILHO AZUL ACOMPANHANDO O CURSOR */
 :root {
     --background: #08090c;
     --surface: #101115;
@@ -1398,10 +1398,7 @@ body {
     border-color: #292b33;
 }
 .skill-symbol { background: #1a1d25; }
-.projects {
-    background: #08090c;
-    color: #f4f4f5;
-}
+.projects { background: #08090c; color: #f4f4f5; }
 .project-card {
     background: linear-gradient(155deg, #15171d, #0e0f13);
     border-color: #292c35;
@@ -1412,28 +1409,31 @@ body {
     border-color: #292c35;
 }
 .footer { border-top-color: #24262e; }
+
+/* O brilho fica em uma camada fixa acima do conteúdo e não captura cliques. */
 .cursor-glow {
-    --glow-x: 50vw;
-    --glow-y: 50vh;
     position: fixed;
-    inset: 0;
-    z-index: 2;
+    left: 0;
+    top: 0;
+    width: 620px;
+    height: 620px;
+    border-radius: 50%;
     pointer-events: none;
+    z-index: 9999;
     opacity: 0;
-    mix-blend-mode: screen;
+    transform: translate(-50%, -50%);
     background: radial-gradient(
-        380px circle at var(--glow-x) var(--glow-y),
-        rgba(48, 105, 190, .24),
-        rgba(35, 76, 137, .12) 35%,
-        transparent 72%
+        circle,
+        rgba(35, 105, 220, .22) 0%,
+        rgba(35, 105, 220, .13) 25%,
+        rgba(35, 105, 220, .06) 48%,
+        transparent 70%
     );
-    transition: opacity .35s ease;
+    transition: opacity .18s ease;
+    will-change: left, top, opacity;
 }
 .cursor-glow.is-visible { opacity: 1; }
-body > *:not(.cursor-glow) {
-    position: relative;
-    z-index: 1;
-}
-@media (prefers-reduced-motion: reduce) {
+
+@media (max-width: 700px), (prefers-reduced-motion: reduce) {
     .cursor-glow { display: none; }
 }
