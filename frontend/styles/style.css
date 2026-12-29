@@ -1423,8 +1423,8 @@ body {
     mix-blend-mode: screen;
     background: radial-gradient(
         380px circle at var(--glow-x) var(--glow-y),
-        rgba(48, 105, 190, .12),
-        rgba(35, 76, 137, .055) 35%,
+        rgba(48, 105, 190, .24),
+        rgba(35, 76, 137, .12) 35%,
         transparent 72%
     );
     transition: opacity .35s ease;
@@ -1433,9 +1433,6 @@ body {
 body > *:not(.cursor-glow) {
     position: relative;
     z-index: 1;
-}
-@media (hover: none), (pointer: coarse) {
-    .cursor-glow { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
     .cursor-glow { display: none; }
